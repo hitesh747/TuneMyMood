@@ -8,7 +8,7 @@
 
 ## 🌟 Project Overview  
 
-TuneMyMood is a **real-time emotion detection & music recommendation app**. Using your webcam or uploaded photos, it detects your current emotion and curates Spotify playlists tailored to your mood.  
+TuneMyMood is a **real-time emotion detection & music recommendation app**. Using your webcam or uploaded photos, it detects your current emotion and curates Youtube songs tailored to your mood.  
 
 🎯 **Why TuneMyMood?**  
 - Bridge **AI + Music** for personalized emotional experiences.  
@@ -23,7 +23,7 @@ TuneMyMood is a **real-time emotion detection & music recommendation app**. Usin
 |---------|-------------|
 | 🤖 **Emotion Detection** | CNN trained on FER2013 detects 7 emotions: Happy, Sad, Angry, Fear, Surprise, Disgust, Neutral |
 | 📷 **Webcam & Image Upload** | Real-time emotion detection or static image prediction |
-| 🎶 **Spotify Integration** | Curated playlists per emotion with full-track playback |
+| 🎶 **Youtube Integration** | Curated playlists per emotion with full-track playback |
 | 🌙 **Dark/Light Mode** | Toggle with a top-right moon icon |
 | ✨ **Animations & UX** | Smooth transitions, emoji display, and responsive layout |
 | ⚡ **Optimized Performance** | Prediction smoothing, minimal API calls, low latency |
